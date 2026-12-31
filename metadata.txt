@@ -1,0 +1,17 @@
+[general]
+name=Spatial QA & Heatmap Auditor
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=One-click spatial quality check (duplicates, invalid geometries, outliers) with automatic heatmap visualization.
+version=1.0.0
+author=Efe Basar Yoney
+email=efebasaryoney@gmail.com
+about=Toolbar plugin that audits any point layer in one click, separates clean and flagged records (duplicates, invalid geometries, spatial outliers), and applies a ready-to-use Heatmap symbology to the cleaned points.
+tracker=https://github.com/efebasar14/spatial_qa_heatmap/issues
+repository=https://github.com/efebasar14/spatial_qa_heatmap
+tags=qa,quality,cleaner,heatmap,outliers,duplicates,point
+homepage=https://github.com/efebasar14/spatial_qa_heatmap
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
